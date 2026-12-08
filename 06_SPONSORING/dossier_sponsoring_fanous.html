@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Fanous · Dossier de sponsoring</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Baloo+Bhaijaan+2:wght@700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=block" rel="stylesheet">
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: 'Nunito Sans', 'Segoe UI', sans-serif; color: #1D3540; font-size: 10.5pt; line-height: 1.5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 210mm; height: 297mm; padding: 20mm 18mm 18mm; position: relative; overflow: hidden; page-break-after: always; break-after: page; background: #FAF6EE; display: flex; flex-direction: column; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.night { background: radial-gradient(ellipse at 30% 40%, #24505C 0%, #163843 45%, #0F262E 100%); color: #F6F0E4; }
+.cream2 { background: #F3ECDD; }
+h1, h2, h3, h4 { font-family: 'Baloo 2', sans-serif; margin: 0; font-weight: 700; line-height: 1.15; }
+h2 { font-size: 27pt; margin: 2mm 0 5mm; max-width: 150mm; }
+h3 { font-size: 14pt; }
+h4 { font-size: 12pt; }
+p { margin: 0; }
+.eye { font-size: 10pt; font-weight: 800; color: #A8621A; display: flex; align-items: center; gap: 2.5mm; text-transform: uppercase; letter-spacing: .08em; }
+.eye::before { content: ""; width: 2.6mm; height: 2.6mm; background: #E0A43B; transform: rotate(45deg); border-radius: .6mm; }
+.night .eye { color: #F2C46D; }
+.lead { font-size: 12.5pt; line-height: 1.55; color: #3D5259; max-width: 160mm; }
+.hang { position: absolute; top: 0; }
+.stars { position: absolute; inset: 0; pointer-events: none; }
+.foot { position: absolute; left: 18mm; right: 18mm; bottom: 9mm; display: flex; justify-content: space-between; font-size: 8pt; color: #7C8B8F; }
+.night .foot { color: #A9C2C6; }
+.foot b { color: #A8621A; } .night .foot b { color: #F2C46D; }
+.src { font-size: 7.5pt; color: #7C8B8F; margin-top: auto; padding-bottom: 4mm; line-height: 1.4; }
+.card { background: #FFFDF8; border: 1.2px solid #E8DCC4; border-radius: 5mm; padding: 5mm 6mm; }
+.dark { background: #1D3540; color: #F6F0E4; border-radius: 5mm; padding: 6mm 7mm; }
+.dark b, .gold { color: #F2C46D; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4.5mm; }
+.ic { width: 13mm; height: 13mm; border-radius: 3.5mm; display: flex; align-items: center; justify-content: center; flex: none; }
+.ic svg { width: 8mm; height: 8mm; }
+.row { display: flex; gap: 4mm; align-items: flex-start; }
+.muted { color: #4C5F66; }
+.small { font-size: 9pt; }
+
+/* cover */
+.cov { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 14mm; position: relative; z-index: 2; }
+.cov .kick { font-size: 10pt; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #E0A43B; }
+.cov .doc { font-family: 'Baloo 2', sans-serif; font-size: 20pt; font-weight: 600; color: #F6F0E4; opacity: .9; margin-top: 3mm; }
+.cov .name { font-family: 'Baloo 2', sans-serif; font-size: 86pt; line-height: .95; font-weight: 800; color: #F2C46D; text-shadow: 0 0 12mm rgba(242,196,109,.35); margin-top: 2mm; }
+.cov .ar { font-family: 'Baloo Bhaijaan 2', sans-serif; font-size: 34pt; color: #F6F0E4; opacity: .85; margin-left: 5mm; font-weight: 800; }
+.cov .tag { font-size: 15pt; line-height: 1.45; max-width: 140mm; margin-top: 5mm; color: #F6F0E4; }
+.cov .meta { display: flex; gap: 3mm; flex-wrap: wrap; margin-top: 8mm; }
+.chip { font-size: 9pt; font-weight: 800; padding: 1.6mm 4.5mm; border-radius: 99px; background: #F2C46D; color: #1D3540; }
+.chip.alt { background: rgba(246,240,228,.12); color: #F6F0E4; border: 1px solid rgba(246,240,228,.35); }
+.cov-art { position: absolute; right: -6mm; top: 0; width: 120mm; height: 200mm; z-index: 1; }
+
+/* team */
+.members { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3.5mm; margin-top: 4mm; }
+.mem { background: #FFFDF8; border: 1.2px solid #E8DCC4; border-radius: 5mm; padding: 4mm 3mm; text-align: center; }
+.av { width: 15mm; height: 15mm; border-radius: 50%; margin: 0 auto 2.5mm; display: flex; align-items: center; justify-content: center; font-family: 'Baloo 2'; font-weight: 800; font-size: 14pt; color: #1D3540; }
+.mem b { display: block; font-size: 9.5pt; line-height: 1.25; }
+.mem span { display: block; font-size: 8pt; color: #4C5F66; line-height: 1.3; margin-top: 1mm; }
+.quote { font-family: 'Baloo 2'; font-size: 17pt; line-height: 1.3; font-weight: 600; color: #1D3540; border-left: 1.6mm solid #E0A43B; padding: 1mm 0 1mm 6mm; margin: 6mm 0; }
+
+/* stats */
+.bigstat { font-family: "Baloo 2"; font-size: 24pt; font-weight: 800; color: #F2C46D; line-height: 1; }
+.stat3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4mm; }
+.stat3 .dark p:not(.bigstat) { font-size: 9.5pt; line-height: 1.45; color: #DCE6E7; margin-top: 2mm; }
+
+/* steps */
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3.5mm; }
+.step { background: #FFFDF8; border-radius: 5mm; padding: 4.5mm; border-top: 1.6mm solid #2E6E7E; }
+.step:nth-child(2) { border-top-color: #E0A43B; } .step:nth-child(3) { border-top-color: #7A5A9A; } .step:nth-child(4) { border-top-color: #3F7A5C; }
+.step .n { font-family: 'Baloo 2'; font-weight: 800; font-size: 18pt; color: #A8621A; line-height: 1; }
+.step h4 { margin: 1.5mm 0 1mm; font-size: 11pt; }
+.step p { font-size: 8.8pt; line-height: 1.4; color: #4C5F66; }
+
+/* timeline */
+.tl { display: flex; flex-direction: column; gap: 0; margin-top: 2mm; }
+.tli { display: grid; grid-template-columns: 22mm 6mm 1fr; gap: 3mm; align-items: start; }
+.tli .w { font-weight: 800; color: #A8621A; font-size: 9.5pt; padding-top: .5mm; text-align: right; }
+.tli .dot { display: flex; flex-direction: column; align-items: center; height: 100%; }
+.tli .dot i { width: 3.4mm; height: 3.4mm; background: #E0A43B; transform: rotate(45deg); border-radius: .6mm; margin-top: 1mm; flex: none; }
+.tli .dot s { flex: 1; width: .6mm; background: #E2D5BB; margin: 1mm 0; text-decoration: none; }
+.tli:last-child .dot s { display: none; }
+.tli .c { padding-bottom: 4mm; }
+.tli .c b { font-size: 10.5pt; }
+.tli .c p { font-size: 9pt; color: #4C5F66; }
+
+/* budget */
+table { border-collapse: collapse; width: 100%; }
+th { font-size: 9pt; text-transform: uppercase; letter-spacing: .06em; text-align: left; color: #4C5F66; padding: 2.5mm 3mm; border-bottom: .8mm solid #1D3540; }
+td { font-size: 9.8pt; padding: 2.6mm 3mm; border-bottom: .3mm solid #E2D5BB; vertical-align: top; }
+td.num, th.num { text-align: right; white-space: nowrap; font-weight: 700; }
+tr:nth-child(even) td { background: #F6EFE1; }
+tr.tot td { background: #1D3540 !important; color: #F6F0E4; font-weight: 800; font-size: 11pt; border: none; }
+tr.tot td.num { color: #F2C46D; }
+.bar { display: flex; height: 7mm; border-radius: 99px; overflow: hidden; margin: 4mm 0 2mm; }
+.bar span { display: block; height: 100%; }
+.legend { display: flex; flex-wrap: wrap; gap: 2mm 5mm; font-size: 8.5pt; color: #4C5F66; }
+.legend i { display: inline-block; width: 3mm; height: 3mm; border-radius: 1mm; margin-right: 1.5mm; vertical-align: -.3mm; }
+
+/* packs */
+.packs { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4mm; align-items: stretch; }
+.pack { border-radius: 6mm; padding: 6mm 5mm; background: #FFFDF8; border: 1.2px solid #E8DCC4; display: flex; flex-direction: column; gap: 2.5mm; position: relative; }
+.pack.hl { background: #1D3540; color: #F6F0E4; border: none; box-shadow: 0 3mm 8mm rgba(29,53,64,.25); }
+.pack .lvl { font-size: 8.5pt; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #A8621A; }
+.pack.hl .lvl { color: #F2C46D; }
+.pack h3 { font-size: 19pt; }
+.pack .amt { font-family: 'Baloo 2'; font-size: 15pt; font-weight: 800; color: #2E6E7E; line-height: 1.1; }
+.pack.hl .amt { color: #F2C46D; }
+.pack .fin { font-size: 8.8pt; line-height: 1.4; color: #4C5F66; background: #F6EFE1; border-radius: 3mm; padding: 2.5mm 3mm; }
+.pack.hl .fin { background: rgba(246,240,228,.1); color: #DCE6E7; }
+.pack ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 1.6mm; }
+.pack li { font-size: 9pt; line-height: 1.35; padding-left: 4.5mm; position: relative; }
+.pack li::before { content: ""; position: absolute; left: 0; top: 1.6mm; width: 1.8mm; height: 1.8mm; background: #E0A43B; transform: rotate(45deg); }
+.badge { position: absolute; top: -3mm; right: 5mm; background: #E0A43B; color: #1D3540; font-size: 7.5pt; font-weight: 800; padding: 1mm 3mm; border-radius: 99px; text-transform: uppercase; letter-spacing: .06em; }
+.mini { width: 11mm; height: 20mm; }
+
+/* why */
+.why { display: grid; grid-template-columns: 1fr 1fr; gap: 4.5mm; }
+.why .card h4 { margin-bottom: 1mm; }
+.why .card p { font-size: 9.3pt; color: #4C5F66; line-height: 1.45; }
+
+/* contact */
+.cta { flex: 1; display: flex; flex-direction: column; justify-content: center; position: relative; z-index: 2; max-width: 130mm; }
+.cta .big { font-family: 'Baloo 2'; font-size: 40pt; line-height: 1.05; font-weight: 800; margin-top: 4mm; }
+.cta .big em { font-style: normal; color: #F2C46D; }
+.cta p.s { font-size: 12.5pt; color: #C9D8DA; margin-top: 6mm; line-height: 1.55; }
+.cbox { margin-top: 10mm; border: 1.2px solid rgba(242,196,109,.55); border-radius: 6mm; padding: 6mm 7mm; background: rgba(246,240,228,.06); display: grid; grid-template-columns: 30mm 1fr; gap: 2.5mm 4mm; font-size: 10.5pt; }
+.cbox span { color: #A9C2C6; font-weight: 700; font-size: 9pt; text-transform: uppercase; letter-spacing: .08em; padding-top: .6mm; }
+.cbox b { color: #F6F0E4; }
+.nextsteps { margin-top: 8mm; display: flex; gap: 3mm; flex-wrap: wrap; }
+
+.lw { height: 30mm; display: flex; align-items: flex-end; }
+.lead { font-size: 13pt; }
+.small { font-size: 10pt; }
+.why { gap: 5.5mm; } .why .card { padding: 7mm 7mm; } .why .card h4 { font-size: 14pt; margin-bottom: 2mm; } .why .card p { font-size: 10.6pt; }
+.step { padding: 5.5mm; } .step p { font-size: 9.8pt; } .step h4 { font-size: 12.5pt; }
+.tli .c b { font-size: 11.5pt; } .tli .c p { font-size: 10pt; } .tli .c { padding-bottom: 6mm; }
+.mem { padding: 6mm 3mm; } .mem b { font-size: 10.5pt; } .mem span { font-size: 9pt; } .av { width: 18mm; height: 18mm; font-size: 16pt; }
+.card h4 { font-size: 12.5pt; }
+.pack li { font-size: 9.6pt; } .pack .fin { font-size: 9.4pt; }
+.cta .big { font-size: 42pt; } .cta { max-width: 150mm; }
+td { font-size: 10.2pt; padding: 3.2mm 3mm; }
+
+.tmp { display: inline-block; border: 1.2px dashed #C0392B; color: #C0392B; background: rgba(192,57,43,.06); border-radius: 2mm; padding: .6mm 2.5mm; font-weight: 800; font-size: 8.5pt; }
+.night .tmp { color: #FFB4A8; border-color: #FFB4A8; background: rgba(255,180,168,.08); }
+.logos { display: flex; gap: 3mm; margin-top: 6mm; }
+.logos .tmp { width: 32mm; height: 14mm; display: flex; align-items: center; justify-content: center; text-align: center; }
+</style>
+</head>
+<body>
+
+
+<svg width="0" height="0" style="position:absolute">
+<defs>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFD98A" stop-opacity=".75"/><stop offset=".45" stop-color="#F2B14D" stop-opacity=".25"/><stop offset="1" stop-color="#F2B14D" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE7A8"/><stop offset=".55" stop-color="#F7BE55"/><stop offset="1" stop-color="#E3902E"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E5A1C"/><stop offset=".5" stop-color="#D79B3E"/><stop offset="1" stop-color="#8E5A1C"/></linearGradient>
+<symbol id="lantern" viewBox="0 0 200 360">
+<circle cx="100" cy="200" r="100" fill="url(#glow)"/>
+<circle cx="100" cy="20" r="14" fill="none" stroke="url(#metal)" stroke-width="7"/>
+<path d="M62 74 Q100 22 138 74 Z" fill="url(#metal)"/>
+<rect x="56" y="72" width="88" height="14" rx="5" fill="#B87A2A"/>
+<path d="M60 86 L140 86 L156 150 L140 268 L60 268 L44 150 Z" fill="url(#glass)"/>
+<path d="M100 86 L100 268 M60 86 L44 150 L60 268 M140 86 L156 150 L140 268 M44 150 L156 150" stroke="#8E5A1C" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M72 112 q8 -12 16 0 q-8 14 -16 0z M112 112 q8 -12 16 0 q-8 14 -16 0z M70 196 q8 -12 16 0 q-8 14 -16 0z M114 196 q8 -12 16 0 q-8 14 -16 0z" fill="#FFF3D1" opacity=".8"/>
+<rect x="54" y="266" width="92" height="16" rx="6" fill="#B87A2A"/>
+<path d="M70 282 L130 282 L112 306 L88 306 Z" fill="url(#metal)"/>
+<path d="M100 306 L100 322" stroke="#B87A2A" stroke-width="5"/>
+<path d="M92 322 L108 322 L104 356 L96 356 Z" fill="#C0392B"/>
+</symbol>
+<symbol id="lanternSmall" viewBox="0 0 200 520">
+<line x1="100" y1="0" x2="100" y2="160" stroke="#B87A2A" stroke-width="4"/>
+<use href="#lantern" x="0" y="150" width="200" height="360"/>
+</symbol>
+<symbol id="star" viewBox="-10 -10 20 20"><path d="M0 -10 L2.4 -2.4 L10 0 L2.4 2.4 L0 10 L-2.4 2.4 L-10 0 L-2.4 -2.4 Z" fill="#F2C46D"/></symbol>
+</defs>
+</svg>
+
+<!-- P1 COVER -->
+<section class="page night">
+<svg class="stars" viewBox="0 0 210 297" preserveAspectRatio="none">
+<use href="#star" x="20" y="22" width="4" height="4"/><use href="#star" x="70" y="40" width="2.6" height="2.6"/><use href="#star" x="44" y="80" width="3" height="3"/><use href="#star" x="186" y="250" width="3.4" height="3.4"/><use href="#star" x="16" y="140" width="2.4" height="2.4"/><use href="#star" x="110" y="18" width="3" height="3"/>
+</svg>
+<svg class="hang" style="left:30mm" width="18mm" height="50mm" viewBox="0 0 200 520"><use href="#lanternSmall"/></svg>
+<svg class="cov-art" viewBox="0 0 640 1060" aria-hidden="true">
+<circle cx="320" cy="620" r="320" fill="url(#glow)"/>
+<line x1="320" y1="0" x2="320" y2="300" stroke="#D79B3E" stroke-width="6"/>
+<use href="#lantern" x="110" y="270" width="420" height="756"/>
+</svg>
+<div class="cov">
+<p class="kick">Dossier de sponsoring · 2026-2027</p>
+<p class="name">Fanous<span class="ar">فانوس</span></p>
+<p class="doc">La lanterne qui apaise les enfants pendant leurs soins</p>
+<p class="tag">Un kit de réalité virtuelle et d’expériences sensorielles douces, en dialecte tunisien, pour réduire la peur et la douleur des enfants à l’hôpital. Aidez-nous à l’allumer.</p>
+<div class="meta"><span class="chip">Projet PACTE · Sup’Com</span><span class="chip alt">Ideathon Scout Ouardia × Sup’Com</span><span class="chip alt">Santé de l’enfant</span></div>
+<div class="logos"><span class="tmp">[TEMP] Logo Sup’Com</span><span class="tmp">[TEMP] Logo PACTE</span><span class="tmp">[TEMP] Logo Scout Ouardia</span></div>
+</div>
+<div class="foot"><span>Équipe Fanous · École Supérieure des Communications de Tunis</span><span>Décembre 2026</span></div>
+</section>
+
+<!-- P2 ÉQUIPE -->
+<section class="page">
+<svg class="hang" style="right:18mm" width="15mm" height="42mm" viewBox="0 0 200 520"><use href="#lanternSmall"/></svg>
+<p class="eye">Qui sommes-nous</p>
+<h2>Cinq étudiants ingénieurs, une seule idée : rendre le soin moins effrayant</h2>
+<p class="lead">Nous sommes une équipe d’élèves ingénieurs de 1ère année à <b>Sup’Com</b> (École Supérieure des Communications de Tunis). Fanous est né dans le cadre de <b>PACTE</b>, le projet d’apprentissage à la communication et au travail en équipe, et a été présenté à l’<b>Ideathon PACTE Scout Ouardia × Sup’Com</b>.</p>
+<p class="quote">« Fanous » veut dire « lanterne » : une petite lumière qui rassure dans un moment difficile. C’est ce que nous voulons offrir à chaque enfant qui passe par un soin.</p>
+<div class="members">
+<div class="mem"><div class="av" style="background:#F7D9A0">AG</div><b>Adem Ghorbel</b><span>Terrain, partenaires et évaluation</span></div>
+<div class="mem"><div class="av" style="background:#BFDCE2">MF</div><b>Mohamed Fraj</b><span>Expériences en réalité virtuelle</span></div>
+<div class="mem"><div class="av" style="background:#D9CDEB">BH</div><b>Bolbeba Hentati</b><span>Sons, contes et odeurs</span></div>
+<div class="mem"><div class="av" style="background:#F4C3B0">RG</div><b>Rahma Grati</b><span>Hygiène, sécurité et validation</span></div>
+<div class="mem"><div class="av" style="background:#A9CDB8">AF</div><b>Aya Ferjani</b><span>Communication</span></div>
+</div>
+<div class="grid2" style="margin-top:10mm">
+<div class="dark"><h3 class="gold">Notre axe</h3><p style="margin-top:2mm;font-size:10pt;line-height:1.5">Axe principal <b>Humanitaire</b> : améliorer les conditions de soin à l’hôpital. Axe secondaire <b>Éducation, technologie et culture</b> : des technologies au service de contes et de voix tunisiennes.</p></div>
+<div class="card"><h3>Ce que nous cherchons</h3><p class="muted" style="margin-top:2mm;font-size:10pt">Des partenaires qui financent ou prêtent le matériel du premier kit, et qui nous ouvrent leur expertise (santé, technologie, communication) pour mener un pilote sérieux dans un service pédiatrique.</p></div>
+</div>
+<div class="foot"><span>Fanous · Dossier de sponsoring</span><b>2</b></div>
+</section>
+
+<!-- P3 PROBLEME -->
+<section class="page cream2">
+<svg class="hang" style="right:18mm" width="15mm" height="42mm" viewBox="0 0 200 520"><use href="#lanternSmall"/></svg>
+<p class="eye">Le problème</p>
+<h2>À l’hôpital, la peur rend le soin plus douloureux</h2>
+<p class="lead">Prise de sang, perfusion, chimiothérapie, pansement de brûlure, dialyse : pour un enfant, ces gestes répétés sont souvent vécus avec angoisse. Et plus l’enfant a peur, plus il a mal, plus le soin est difficile pour lui, ses parents et les soignants.</p>
+<div class="stat3" style="margin-top:7mm">
+<div class="dark"><p class="bigstat">La majorité</p><p>des enfants ont peur des aiguilles, selon une revue de 119 études (McLenon &amp; Rogers, 2019).</p></div>
+<div class="dark"><p class="bigstat">Durable</p><p>Un soin vécu dans la peur peut laisser une trace : les chercheurs parlent de « stress traumatique médical pédiatrique » (Price et al., 2016).</p></div>
+<div class="dark"><p class="bigstat">Répété</p><p>Chimiothérapie, dialyse, rééducation, pansements : des soins longs qui reviennent chaque semaine.</p></div>
+</div>
+<div class="card" style="margin-top:7mm">
+<div class="row"><div class="ic" style="background:#F7D9A0"><svg viewBox="0 0 60 60"><rect x="6" y="18" width="48" height="24" rx="10" fill="#1D3540"/><circle cx="20" cy="30" r="6" fill="#F2C46D"/><circle cx="40" cy="30" r="6" fill="#F2C46D"/></svg></div>
+<div><h3>Ce que montre la recherche</h3><p class="muted" style="margin-top:1.5mm;font-size:10pt">La réalité virtuelle est étudiée depuis plus de vingt ans pour distraire les patients pendant les soins. Une méta-analyse de 15 essais randomisés pendant la chimiothérapie et 16 essais chez l’enfant brûlé rapportent des résultats encourageants sur la douleur et l’anxiété. Des hôpitaux comme le Lucile Packard Children’s Hospital de Stanford (programme CHARIOT) ou des solutions comme Smileyscope en Australie l’utilisent déjà avec les enfants.</p></div></div>
+</div>
+<div class="card" style="margin-top:4.5mm">
+<div class="row"><div class="ic" style="background:#BFDCE2"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="22" fill="none" stroke="#1D3540" stroke-width="5"/><path d="M18 34c4 6 20 6 24 0" stroke="#1D3540" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="22" cy="24" r="3" fill="#1D3540"/><circle cx="38" cy="24" r="3" fill="#1D3540"/></svg></div>
+<div><h3>Ce qui manque ici</h3><p class="muted" style="margin-top:1.5mm;font-size:10pt">Ces outils sont pensés en anglais ou en français, pour d’autres cultures. Un enfant tunisien se calme mieux avec une voix qui parle comme sa famille, des contes qu’il connaît, des paysages qui lui ressemblent. C’est la place de Fanous.</p></div></div>
+</div>
+<p class="src">Sources : McLenon &amp; Rogers, J. Adv. Nurs. 2019 (PMID 30109720) · Price et al., J. Pediatr. Psychol. 2016 (PMID 26319585) · Méta-analyse VR et chimiothérapie (PMID 37804753) · VR et brûlures pédiatriques, Frontiers in Virtual Reality 2025.</p>
+<div class="foot"><span>Fanous · Dossier de sponsoring</span><b>3</b></div>
+</section>
+
+<!-- P4 SOLUTION -->
+<section class="page">
+<svg class="hang" style="right:18mm" width="15mm" height="42mm" viewBox="0 0 200 520"><use href="#lanternSmall"/></svg>
+<p class="eye">Notre solution</p>
+<h2>La Fanous Box : un petit voyage pendant le soin</h2>
+<p class="lead">Pendant le geste médical, l’enfant met un casque et part ailleurs : sous la mer, dans les étoiles, ou dans un conte raconté en tounsi. Ses sens sont occupés, son attention quitte l’aiguille.</p>
+<div class="grid2" style="margin-top:6mm">
+<div class="card row"><div class="ic" style="background:#F7D9A0"><svg viewBox="0 0 60 60"><rect x="6" y="18" width="48" height="24" rx="10" fill="#1D3540"/><circle cx="20" cy="30" r="6" fill="#F2C46D"/><circle cx="40" cy="30" r="6" fill="#F2C46D"/></svg></div><div><h4>Vidéo immersive 360°</h4><p class="muted small">Balade sous-marine, voyage dans l’espace, paysages tunisiens : des scènes calmes et stables, sans mouvements brusques.</p></div></div>
+<div class="card row"><div class="ic" style="background:#D9CDEB"><svg viewBox="0 0 60 60"><path d="M14 22h8l12-10v36L22 38h-8z" fill="#1D3540"/><path d="M42 20c5 5 5 15 0 20" stroke="#1D3540" stroke-width="5" fill="none" stroke-linecap="round"/></svg></div><div><h4>Contes et voix en tounsi</h4><p class="muted small">Des histoires et des consignes douces en dialecte tunisien, créées par l’équipe, pour que l’enfant se sente chez lui.</p></div></div>
+<div class="card row"><div class="ic" style="background:#BFDCE2"><svg viewBox="0 0 60 60"><circle cx="22" cy="24" r="12" fill="#2E6E7E" opacity=".8"/><circle cx="38" cy="24" r="12" fill="#E0A43B" opacity=".8"/><circle cx="30" cy="38" r="12" fill="#7A5A9A" opacity=".8"/></svg></div><div><h4>Couleurs apaisantes</h4><p class="muted small">Des ambiances de couleurs choisies pour calmer, adaptées à l’âge et au soin.</p></div></div>
+<div class="card row"><div class="ic" style="background:#F4C3B0"><svg viewBox="0 0 60 60"><path d="M30 8c10 12 16 20 16 28a16 16 0 0 1-32 0c0-8 6-16 16-28z" fill="#1D3540"/><path d="M30 30c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z" fill="#F2C46D"/></svg></div><div><h4>Odeur douce, si souhaitée</h4><p class="muted small">Une capsule individuelle, jamais de diffuseur collectif, seulement avec l’accord du médecin et du patient.</p></div></div>
+</div>
+<h3 style="margin:8mm 0 3.5mm">Une séance Fanous, en quatre temps</h3>
+<div class="steps">
+<div class="step"><p class="n">1</p><h4>Choisir</h4><p>L’enfant choisit son voyage parmi 3 à 6 options, avec ses parents et le soignant.</p></div>
+<div class="step"><p class="n">2</p><h4>Partir</h4><p>Le casque est mis 1 à 2 minutes avant le geste pour que l’enfant soit déjà ailleurs.</p></div>
+<div class="step"><p class="n">3</p><h4>Être accompagné</h4><p>Le soin se fait pendant le voyage. Arrêt immédiat au moindre inconfort.</p></div>
+<div class="step"><p class="n">4</p><h4>Revenir</h4><p>Retrait 1 à 2 minutes après, puis nettoyage du casque selon le protocole d’hygiène.</p></div>
+</div>
+<div class="dark" style="margin-top:7mm;display:flex;gap:5mm;align-items:center;flex-wrap:wrap;font-weight:700;font-size:10pt">
+<b style="font-size:11pt">Toujours</b><span>· le patient choisit</span><span>· arrêt immédiat possible</span><span>· aucune donnée personnelle</span><span>· accord des parents et de l’équipe médicale</span><span>· pas avant 4-5 ans</span>
+</div>
+<div class="foot"><span>Fanous · Dossier de sponsoring</span><b>4</b></div>
+</section>
+
+<!-- P5 PLAN -->
+<section class="page cream2">
+<svg class="hang" style="right:18mm" width="15mm" height="42mm" viewBox="0 0 200 520"><use href="#lanternSmall"/></svg>
+<p class="eye">Feuille de route</p>
+<h2>Un pilote sérieux, étape par étape, sur 14 semaines</h2>
+<p class="lead" style="margin-bottom:6mm">Nous commençons petit et prudent : un seul service, des tests sans patients d’abord, et aucun patient avant l’accord écrit de l’hôpital et des parents.</p>
+<div class="grid2" style="grid-template-columns: 1.25fr 1fr; gap:7mm">
+<div class="tl">
+<div class="tli"><p class="w">Sem. 1-3</p><div class="dot"><i></i><s></s></div><div class="c"><b>Étude de terrain</b><p>Rencontres avec soignants et familles dans un service pédiatrique ; synthèse des besoins.</p><p style="margin-top:1mm"><span class="tmp">[TEMP] Service partenaire : à confirmer</span></p></div></div>
+<div class="tli"><p class="w">Sem. 4-6</p><div class="dot"><i></i><s></s></div><div class="c"><b>Conception des expériences</b><p>Trois voyages (mer, espace, conte tunisien), sons, couleurs et odeurs, validés par un médecin.</p></div></div>
+<div class="tli"><p class="w">Sem. 7-9</p><div class="dot"><i></i><s></s></div><div class="c"><b>Prototype de la Fanous Box</b><p>Vidéos 360°, voix en dialecte, 2 casques, fiche de nettoyage ; tests sans patients.</p></div></div>
+<div class="tli"><p class="w">Sem. 10-11</p><div class="dot"><i></i><s></s></div><div class="c"><b>Validation avec l’hôpital</b><p>Médecin, pharmacien, hygiène : accord écrit et protocole d’utilisation.</p></div></div>
+<div class="tli"><p class="w">Sem. 12-13</p><div class="dot"><i></i><s></s></div><div class="c"><b>Pilote et évaluation</b><p>Séances supervisées ; douleur (échelle des visages) et satisfaction, avec et sans casque.</p></div></div>
+<div class="tli"><p class="w">Sem. 13-14</p><div class="dot"><i></i><s></s></div><div class="c"><b>Rapport d’impact et restitution</b><p>Rapport chiffré, vidéo, présentation aux partenaires et à l’hôpital.</p></div></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:4.5mm">
+<div class="dark"><h3 class="gold">Ce que nous mesurons</h3>
+<p style="margin-top:2.5mm;font-size:9.8pt;line-height:1.5"><b>1.</b> La douleur et l’anxiété ressenties, avant et après la séance (échelle à visages pour l’enfant).</p>
+<p style="margin-top:2mm;font-size:9.8pt;line-height:1.5"><b>2.</b> La part des séances menées jusqu’au bout et la satisfaction des enfants, des parents et des soignants.</p></div>
+<div class="card"><h3>Nos garde-fous</h3>
+<p class="muted small" style="margin-top:2mm">Interface faciale lavable ou protection jetable, séances courtes, scènes stables, odeur individuelle et optionnelle, aucune caméra ni micro activés, aucun enregistrement de données de santé.</p></div>
+<div class="card"><h3>Mentors</h3>
+<p class="muted small" style="margin-top:2mm">Le projet est suivi par les mentors de l’Ideathon (volet médical, inclusion, design d’expérience, gestion de projet).</p></div>
+</div>
+</div>
+<div class="foot"><span>Fanous · Dossier de sponsoring</span><b>5</b></div>
+</section>
+
+<!-- P6 BUDGET -->
+<section class="page">
+<svg class="hang" style="right:18mm" width="15mm" height="42mm" viewBox="0 0 200 520"><use href="#lanternSmall"/></svg>
+<p class="eye">Budget</p>
+<h2>Moins de 10 000 DT pour allumer la première Fanous Box</h2>
+<p class="lead">Le budget couvre un premier kit complet de deux casques, les contenus en dialecte tunisien et le pilote. Chaque dinar est suivi et justifié dans le rapport final remis aux partenaires.</p>
+<table style="margin-top:6mm">
+<tr><th>Poste</th><th>Détail</th><th class="num">Montant estimé</th></tr>
+<tr><td><b>Casques VR</b></td><td>2 casques autonomes (Meta Quest 3S, 256 Go, prix constaté en Tunisie : 2 859 DT l’unité)</td><td class="num">5 720 DT</td></tr>
+<tr><td><b>Hygiène</b></td><td>Interfaces faciales en silicone lavables, protections jetables, lingettes compatibles</td><td class="num">400 DT</td></tr>
+<tr><td><b>Audio</b></td><td>2 casques audio individuels, adaptateurs</td><td class="num">350 DT</td></tr>
+<tr><td><b>Sensoriel</b></td><td>Capsules et diffuseurs individuels, huiles douces validées</td><td class="num">300 DT</td></tr>
+<tr><td><b>Contenus</b></td><td>Enregistrement des voix en tounsi, musique libre de droits, location d’une caméra 360°</td><td class="num">1 200 DT</td></tr>
+<tr><td><b>Fanous Box</b></td><td>Mallette de rangement, étiquetage, kit de nettoyage</td><td class="num">450 DT</td></tr>
+<tr><td><b>Communication</b></td><td>Affiches, vidéo, impression du rapport d’impact</td><td class="num">500 DT</td></tr>
+<tr><td><b>Imprévus et terrain</b></td><td>Déplacements vers l’hôpital, marge d’environ 10 %</td><td class="num">880 DT</td></tr>
+<tr class="tot"><td colspan="2">Total du premier kit et du pilote</td><td class="num">9 800 DT</td></tr>
+</table>
+<div class="bar"><span style="width:58.4%;background:#2E6E7E"></span><span style="width:12.2%;background:#E0A43B"></span><span style="width:11.1%;background:#7A5A9A"></span><span style="width:9.3%;background:#3F7A5C"></span><span style="width:9%;background:#C9B99A"></span></div>
+<div class="legend"><span><i style="background:#2E6E7E"></i>Casques 58 %</span><span><i style="background:#E0A43B"></i>Contenus 12 %</span><span><i style="background:#7A5A9A"></i>Hygiène, audio, sensoriel 11 %</span><span><i style="background:#3F7A5C"></i>Box et communication 9 %</span><span><i style="background:#C9B99A"></i>Imprévus 9 %</span></div>
+<p class="src" style="margin-top:6mm">Prix du casque : Tunisianet, décembre 2026. Les autres montants sont des estimations de l’équipe, à affiner avec les devis. Un don de matériel (casques, impression, studio) réduit d’autant le besoin financier.</p>
+<div class="foot"><span>Fanous · Dossier de sponsoring</span><b>6</b></div>
+</section>
+
+<!-- P7 PACKS -->
+<section class="page cream2">
+<svg class="hang" style="right:18mm" width="15mm" height="42mm" viewBox="0 0 200 520"><use href="#lanternSmall"/></svg>
+<p class="eye">Devenir partenaire</p>
+<h2>Trois façons d’allumer la lanterne</h2>
+<p class="lead" style="margin-bottom:8mm">Votre soutien peut être financier ou en nature. Chaque partenaire reçoit le rapport d’impact du pilote et une visibilité adaptée à son engagement.</p>
+<p style="margin:-4mm 0 7mm"><span class="tmp">[TEMP] Modalités de versement : structure qui reçoit les fonds à définir</span></p>
+<div class="packs">
+<div class="pack">
+<div class="lw"><svg class="mini" viewBox="0 0 200 360"><use href="#lantern"/></svg></div>
+<p class="lvl">Niveau 1</p><h3>Étincelle</h3><p class="amt">jusqu’à 1 500 DT<br><span style="font-size:10pt;font-weight:600">ou don en nature</span></p>
+<p class="fin">Finance par exemple les contenus en dialecte ou le kit d’hygiène.</p>
+<ul><li>Logo sur la page « Merci » du rapport et de la vidéo</li><li>Remerciement sur nos réseaux sociaux</li><li>Rapport d’impact du pilote</li></ul>
+</div>
+<div class="pack hl">
+<span class="badge">Le plus utile</span>
+<div class="lw"><svg class="mini" viewBox="0 0 200 360" style="width:14mm;height:25mm"><use href="#lantern"/></svg></div>
+<p class="lvl">Niveau 2</p><h3>Lanterne</h3><p class="amt">1 500 à 4 000 DT</p>
+<p class="fin">Finance un casque complet et son équipement d’hygiène : un enfant accompagné à chaque soin.</p>
+<ul><li>Tout le niveau Étincelle</li><li>Logo sur la Fanous Box et l’affiche du projet</li><li>Publication dédiée et mention lors de la présentation finale</li><li>Invitation à la restitution du pilote</li></ul>
+</div>
+<div class="pack">
+<div class="lw"><svg class="mini" viewBox="0 0 200 360" style="width:16mm;height:29mm"><use href="#lantern"/></svg></div>
+<p class="lvl">Niveau 3</p><h3>Grand Fanous</h3><p class="amt">à partir de 5 000 DT</p>
+<p class="fin">Partenaire principal : finance le kit complet et le pilote.</p>
+<ul><li>Tous les avantages précédents</li><li>« Fanous Box offerte par … » sur le kit</li><li>Logo en tête de tous nos supports</li><li>Visite du service et contenu RSE co-construit (photos, témoignages avec accord)</li></ul>
+</div>
+</div>
+<div class="card" style="margin-top:7mm">
+<h3>Soutien en nature, tout aussi précieux</h3>
+<div class="grid3" style="margin-top:3mm">
+<p class="muted small"><b style="color:#1D3540">Matériel</b> · casques VR, casques audio, tablettes, mallette.</p>
+<p class="muted small"><b style="color:#1D3540">Création</b> · studio d’enregistrement, voix, caméra 360°, montage.</p>
+<p class="muted small"><b style="color:#1D3540">Expertise</b> · mentorat santé, design, communication, impression.</p>
+</div>
+</div>
+<div class="foot"><span>Fanous · Dossier de sponsoring</span><b>7</b></div>
+</section>
+
+<!-- P8 POURQUOI -->
+<section class="page">
+<svg class="hang" style="right:18mm" width="15mm" height="42mm" viewBox="0 0 200 520"><use href="#lanternSmall"/></svg>
+<p class="eye">Pourquoi nous soutenir</p>
+<h2>Un engagement concret, visible et mesurable</h2>
+<div class="why" style="margin-top:4mm">
+<div class="card"><h4>Un impact humain direct</h4><p>Votre soutien se transforme en moments de soin moins douloureux pour des enfants hospitalisés en Tunisie.</p></div>
+<div class="card"><h4>Des résultats chiffrés</h4><p>Vous recevez un rapport d’impact avec nos deux indicateurs : douleur ressentie et séances menées à terme.</p></div>
+<div class="card"><h4>Une histoire RSE forte</h4><p>Santé de l’enfant, innovation et culture tunisienne : un projet qui parle à vos clients et à vos collaborateurs.</p></div>
+<div class="card"><h4>Les Objectifs de développement durable</h4><p>Fanous contribue à l’ODD 3 (bonne santé et bien-être) et à l’ODD 9 (innovation), avec des jeunes talents tunisiens.</p></div>
+<div class="card"><h4>La jeunesse tunisienne</h4><p>Vous soutenez cinq futurs ingénieurs de Sup’Com qui apprennent à mettre la technologie au service des autres.</p></div>
+<div class="card"><h4>Un projet qui peut grandir</h4><p>Après le pilote : d’autres services (brûlés, dialyse, oncologie), d’autres hôpitaux, et des contenus pour les adultes.</p></div>
+</div>
+<div class="dark" style="margin-top:7mm">
+<h3 class="gold">Notre engagement envers vous</h3>
+<p style="margin-top:2.5mm;font-size:10pt;line-height:1.55">Transparence sur chaque dépense, aucune utilisation de votre nom sans votre accord, aucune photo d’enfant sans l’autorisation écrite des parents et de l’hôpital, et un point d’étape à mi-parcours.</p>
+</div>
+<div class="foot"><span>Fanous · Dossier de sponsoring</span><b>8</b></div>
+</section>
+
+<!-- P9 CONTACT -->
+<section class="page night">
+<svg class="stars" viewBox="0 0 210 297" preserveAspectRatio="none">
+<use href="#star" x="30" y="30" width="3.4" height="3.4"/><use href="#star" x="120" y="20" width="2.4" height="2.4"/><use href="#star" x="22" y="260" width="3" height="3"/><use href="#star" x="96" y="276" width="2.4" height="2.4"/>
+</svg>
+<svg class="hang" style="right:20mm" width="34mm" height="96mm" viewBox="0 0 200 520"><use href="#lanternSmall"/></svg>
+<svg class="hang" style="right:62mm" width="20mm" height="58mm" viewBox="0 0 200 520"><use href="#lanternSmall"/></svg>
+<div class="cta">
+<p class="eye">Rejoignez-nous</p>
+<p class="big">On soigne le corps,<br><em>on éclaire le cœur.</em></p>
+<p class="s">Devenez l’un des premiers partenaires de Fanous et aidez-nous à offrir à chaque enfant une petite lumière pendant ses soins.</p>
+<div class="cbox">
+<span>Contact</span><b>Adem Ghorbel, équipe Fanous</b>
+<span>E-mail</span><b>adem.ghorbel@supcom.tn</b>
+<span>Téléphone</span><b>+216 21 033 874</b>
+<span>Adresse</span><b>Sup’Com, Cité Technologique des Communications, Ariana</b>
+</div>
+<div class="nextsteps"><span class="chip">1. Un appel de 15 minutes</span><span class="chip alt">2. Choix du niveau</span><span class="chip alt">3. Convention de partenariat</span></div>
+</div>
+<div class="foot"><span>Équipe Fanous · Adem Ghorbel · Rahma Grati · Bolbeba Hentati · Aya Ferjani · Mohamed Fraj</span><b>9</b></div>
+</section>
+
+</body>
+</html>

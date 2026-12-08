@@ -1,0 +1,31 @@
+PROJET FANOUS (فانوس) · Ideathon PACTE · Scout Ouardia x Sup'Com
+Équipe : Adem Ghorbel, Rahma Grati, Bolbeba Hentati, Aya Ferjani, Mohamed Fraj
+
+01_A_SOUMETTRE
+   Pitch_Fanous_AR.pdf ............ LE fichier à uploader sur le formulaire
+                                     (forms.gle/Rgm4e68NhyknSQuD7). Une copie va aussi sur clé USB.
+                                     C'est aussi le support projeté pendant le pitch de 3 min.
+
+02_PREPARATION_PITCH
+   Script_Pitch_Fanous_Darija.pdf .. Pour l'équipe seulement, à ne pas soumettre.
+                                     Contient :
+                                     - le texte du pitch de 3 min en derja, par membre ;
+                                     - l'elevator pitch de 1 min 30, sans support ;
+                                     - les questions probables du jury, avec réponses ;
+                                     - les conseils et la checklist.
+
+03_DOCUMENTS_IDEATHON
+   Cahier des charges et liste des invités (documents officiels).
+
+04_FICHIERS_MODIFIABLES
+   Les sources HTML des deux PDF. On les modifie, puis on régénère le PDF.
+
+05_REFERENCES
+   Dossier PACTE : idées, VR, olfaction, protocole, bibliographie.
+
+NOUVEAU (8 décembre 2026)
+   01_A_SOUMETTRE/Pitch_Fanous_FR.pdf .. Le même pitch, en français.
+   06_SPONSORING ........................ Dossier sponsor (PDF + HTML modifiable)
+                                          et modèles d'e-mail pour les entreprises.
+   plan.md .............................. Guide pas à pas pour trouver des sponsors
+                                          (liste des entreprises, calendrier, questions).
