@@ -14,6 +14,7 @@ Fanous apaise les enfants pendant leurs soins à l'hôpital, grâce à la réali
 | `04_FICHIERS_MODIFIABLES/` | Sources HTML des pitchs |
 | `05_REFERENCES/` | Dossier de recherche : VR, olfaction, protocole, bibliographie |
 | `06_SPONSORING/` | Dossier sponsor et modèles d'e-mail |
+| `Idee_Fanous.md` | L'idée seule : problème, solution, fonctionnement, impact |
 | `plan.md` | Guide pour trouver des sponsors |
 
 Voir aussi `LISEZ-MOI.txt`.
